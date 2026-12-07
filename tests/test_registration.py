@@ -1,7 +1,7 @@
 import time
 from pages.registration_page import RegistrationPage
 
-VALID_EMAIL = "manuel_009@gmail.com" # тестовый емейл
+VALID_EMAIL = "manuel_1974@gmail.com" # тестовый емейл
 VALID_PASSWORD = "Manuel12345$" # тестовый пароль
 INVALID_EMAIL = "manuegmail.com"
 INVALID_PASSWORD = "Ma12345"
